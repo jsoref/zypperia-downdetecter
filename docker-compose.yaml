@@ -6,6 +6,6 @@ services:
     volumes:
       - ./config.js:/app/config.js
   api:
-    image: ghrc.io/zephyrorg/rcp:main
+    image: ghcr.io/zephyrorg/rcp:main
     ports:
       - 8080:8080
